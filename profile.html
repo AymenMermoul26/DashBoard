@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Fremwork file -->
+    <link rel="stylesheet" href="css/fremwork.css">
+    <!-- Main css file  -->
+    <link rel="stylesheet" href="/css/master.css">
+    <!-- Fontawesom library  -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <title>Profile</title>
+</head>
+
+<body>
+    <div class="page d-flex">
+        <div class="sidebar p-20 bg-white p-relative ">
+            <h3 class="p-relative text-c mt-0 fw-700">
+                Elzero
+            </h3>
+            <ul>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="dashbaord.html">
+                        <i class="fa-solid fa-chart-bar fa-fw"></i>
+                        <span class="hide-mobile">Dashbord</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="setting.html">
+                        <i class="fa-solid fa-gear fa-fw"></i>
+                        <span class="hide-mobile">Setting</span>
+                    </a></li>
+                <li><a class="active d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="profile.html">
+                        <i class="fa-solid fa-user fa-fw"></i>
+                        <span class="hide-mobile">Profile</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="projects.html">
+                        <i class="fa-solid fa-diagram-project fa-fw"></i>
+                        <span class="hide-mobile">Project</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="courses.html">
+                        <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                        <span class="hide-mobile">Courses</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="friends.html">
+                        <i class="fa-solid fa-address-book fa-fw"></i>
+                        <span class="hide-mobile">Friends</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="files.html">
+                        <i class="fa-solid fa-file fa-fw"></i>
+                        <span class="hide-mobile">File</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="plans.html">
+                        <i class="fa-solid fa-id-card fa-fw"></i>
+                        <span class="hide-mobile">Plans</span>
+                    </a></li>
+            </ul>
+        </div>
+        <div class="content overflow w-full">
+            <header class="p-15 d-flex space-btw bg-white">
+                <div class="serch p-relative ">
+                    <input class="p-10" type="search" placeholder="Type A Keyword">
+                </div>
+                <div class="icon d-flex  aligne-item">
+                    <span class="notification p-relative">
+                        <i class="fa-regular fa-bell fa-lg  p-relative"></i>
+                    </span>
+                    <img src="imgs/avatar.png" alt="" class="br-50">
+                </div>
+            </header>
+            <h1 class="p-relative ">
+                Profile
+            </h1>
+            <div class="Profile-page m-20 ">
+                <div class="overview bg-white d-flex aligne-item br-10">
+                    <div class="part-one flex-center p-20">
+                        <img src="imgs/avatar.png" alt="">
+                        <span class="d-block fs-20 fw-700 mt-15 mp-10">
+                            Aymen Mermoul
+                        </span>
+                        <span class="level d-block p-relative fs-16 c-gray mp-20">
+                            Level 12
+                        </span>
+                        <ul class="d-flex">
+                            <li><i class="fa-solid fa-star"></i></li>
+                            <li><i class="fa-solid fa-star"></i></li>
+                            <li><i class="fa-solid fa-star"></i></li>
+                            <li><i class="fa-solid fa-star"></i></li>
+                            <li><i class="fa-solid fa-star"></i></li>
+                        </ul>
+                        <span class="fs-13 c-gray mt-10">
+                            234 Rating
+                        </span>
+                    </div>
+                    <div class="part-two w-full text-c-mobile">
+                        <div class="box d-flex p-20 aligne-item">
+                            <h4 class="w-full fw-600 c-gray fs-16 m-0">
+                                General Information
+                            </h4>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Full Name</span>
+                                <span class="c-black fw-700">Aymen Mermoul</span>
+                            </div>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Gender</span>
+                                <span class="c-black fw-700">Male</span>
+                            </div>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Contry</span>
+                                <span class="c-black fw-700">Algrai</span>
+                            </div>
+                            <div class="fs-14 pt-15">
+                               <label class="toggle" for="toggle1">
+                                    <input class="toggle-checkbox" type="checkbox" name="toggle" id="toggle1" checked>
+                                    <span class="toggle-switch-info"></span>
+                               </label>
+                            </div>
+                        </div>
+                        <div class="box d-flex p-20 aligne-item">
+                            <h4 class="w-full fw-600 c-gray fs-16 m-0">
+                                Personal Information
+                            </h4>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Email</span>
+                                <span class="c-black fw-700">ayme@gmail.com</span>
+                            </div>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Phone</span>
+                                <span class="c-black fw-700">022329832</span>
+                            </div>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Date Of Birth</span>
+                                <span class="c-black fw-700">01/01/2001</span>
+                            </div>
+                            <div class="fs-14 pt-15">
+                                <label class="toggle" for="toggle2">
+                                    <input class="toggle-checkbox" type="checkbox" name="toggle" id="toggle2">
+                                    <span class="toggle-switch-info"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="box d-flex p-20 aligne-item">
+                            <h4 class="w-full fw-600 c-gray fs-16 m-0">
+                                Job Information
+                            </h4>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Title</span>
+                                <span class="c-black fw-700">Front-End Developer</span>
+                            </div>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Programing Language</span>
+                                <span class="c-black fw-700">C++, JS</span>
+                            </div>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Years Of Experience</span>
+                                <span class="c-black fw-700">2+</span>
+                            </div>
+                            <div class="fs-14 pt-15">
+                                <label class="toggle" for="toggle3">
+                                    <input class="toggle-checkbox" type="checkbox" name="toggle" id="toggle3" checked>
+                                    <span class="toggle-switch-info"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="box d-flex p-20 aligne-item">
+                            <h4 class="w-full fw-600 c-gray fs-16 m-0">
+                                Billing Information
+                            </h4>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Payment Methode</span>
+                                <span class="c-black fw-700">Paypal</span>
+                            </div>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Email</span>
+                                <span class="c-black fw-700">ayme@gami.com</span>
+                            </div>
+                            <div class="fs-14 pt-10">
+                                <span class="c-gray">Subscripton</span>
+                                <span class="c-black fw-700">Weekly</span>
+                            </div>
+                            <div class="fs-14 pt-15">
+                                <label class="toggle" for="toggle4">
+                                    <input class="toggle-checkbox" type="checkbox" name="toggle" id="toggle4" checked>
+                                    <span class="toggle-switch-info"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               <div class="others-parts d-flex gap-20">
+                <div class="my-skills bg-white p-20 mt-20 br-10">
+                    <h2 class="spical-title ">
+                        My Skills
+                    </h2>
+                    <p>
+                        Complete Skills List
+                    </p>
+                    <ul class="text-c-mobile">
+                        <li>
+                            <span class="p-5-10 br-6">
+                                HTML
+                            </span>
+                            <span class="p-5-10 br-6">
+                                CSS
+                            </span>
+                            <span class="p-5-10 br-6">
+                                javaScrit
+                            </span>
+                        </li>
+                        <li>
+                            <span class="p-5-10 br-6">
+                                Bootstrap
+                            </span>
+                            <span class="p-5-10 br-6">
+                                Tailwindcss
+                            </span>
+                            <span class="p-5-10 br-6">
+                                Sass
+                            </span>
+                        </li>
+                        <li>
+                            <span class="p-5-10 br-6">
+                                Reactjs
+                            </span>
+                            <span class="p-5-10 br-6">
+                                Veujs
+                            </span>
+                            <span class="p-5-10 br-6">
+                                Angelar
+                            </span>
+                        </li>
+                        <li>
+                            <span class="p-5-10 br-6">
+                                Figma
+                            </span>
+                            <span class="p-5-10 br-6">
+                                Adobe XD
+                            </span>
+                        </li>
+                        <li>
+                            <span class="p-5-10 br-6">
+                                C++
+                            </span>
+                            <span class="p-5-10 br-6">
+                                OPP
+                            </span>
+                            <span class="p-5-10 br-6">
+                                DSA
+                            </span>
+                        </li>
+                        <li>
+                            <span class="p-5-10 br-6">
+                                Python
+                            </span>
+                            <span class="p-5-10 br-6">
+                                Flask
+                            </span>
+                            <span class="p-5-10 br-6">
+                                Django
+                            </span>
+                        </li>
+                        <li>
+                            <span class="p-5-10 br-6">
+                                PHP
+                            </span>
+                            <span class="p-5-10 br-6">
+                                Laravel
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="last-active bg-white p-20 mt-20 br-10">
+                    <h2 class="spical-title ">
+                        Latest Activities
+                    </h2>
+                    <p>
+                        Complete Skills List
+                    </p>
+                    <div class="box d-flex aligne-item text-c-mobile">
+                        <img src="imgs/activity-01.png" alt="">
+                        <div class="text">
+                            <span class="d-block mp-15">
+                                Store
+                            </span>
+                            <span class="d block c-gray fs-16">
+                                Bought The Mastering Python Course
+                            </span>
+                        </div>
+                        <div class="time">
+                            <span class="d-block mp-15">
+                                20:45
+                            </span>
+                            <span class="d block c-gray">
+                                Yesterday
+                            </span>
+                        </div>
+                    </div>
+                    <div class="box d-flex aligne-item text-c-mobile">
+                        <img src="imgs/activity-02.png" alt="">
+                        <div class="text">
+                            <span class="d-block mp-15">
+                                Academy
+                            </span>
+                            <span class="d block c-gray fs-16">
+                                Got The PHP Certificate
+                            </span>
+                        </div>
+                        <div class="time">
+                            <span class="d-block mp-15">
+                                09:25
+                            </span>
+                            <span class="d block c-gray">
+                                Yesterday
+                            </span>
+                        </div>
+                    </div>
+                    <div class="box d-flex aligne-item text-c-mobile">
+                        <img src="imgs/activity-03.png" alt="">
+                        <div class="text">
+                            <span class="d-block mp-15">
+                                Badges
+                            </span>
+                            <span class="d block c-gray fs-16">
+                                Unlocked The 10 Skills Badge
+                            </span>
+                        </div>
+                        <div class="time">
+                            <span class="d-block mp-15">
+                                12:00
+                            </span>
+                            <span class="d block c-gray">
+                                Yesterday
+                            </span>
+                        </div>
+                    </div>
+                    <div class="box d-flex aligne-item text-c-mobile">
+                        <img src="imgs/activity-01.png" alt="">
+                        <div class="text">
+                            <span class="d-block mp-15">
+                                Store
+                            </span>
+                            <span class="d block c-gray fs-16">
+                                Bought The JavaScript Course
+                            </span>
+                        </div>
+                        <div class="time">
+                            <span class="d-block mp-15">
+                                12:00
+                            </span>
+                            <span class="d block c-gray">
+                                Yesterday
+                            </span>
+                        </div>
+                    </div>
+                </div>
+               </div>
+            </div>
+        </div>
+</body>
