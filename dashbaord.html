@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Fremwork file -->
+    <link rel="stylesheet" href="css/fremwork.css">
+    <!-- Main css file  -->
+    <link rel="stylesheet" href="/css/master.css">
+    <!-- Fontawesom library  -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <title>Dashbord</title>
+</head>
+<body>
+    <div class="page d-flex">
+        <div class="sidebar p-20 bg-white p-relative ">
+            <h3 class="p-relative text-c mt-0 fw-700">
+                Elzero
+            </h3>
+            <ul>
+                <li><a class="active d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="dashbaord.html"> 
+                    <i class="fa-solid fa-chart-bar fa-fw"></i>
+                    <span class="hide-mobile">Dashbord</span>
+                </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500"  href="setting.html">
+                    <i class="fa-solid fa-gear fa-fw"></i>
+                    <span class="hide-mobile">Setting</span>
+                </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500"  href="profile.html">
+                    <i class="fa-solid fa-user fa-fw"></i>
+                    <span class="hide-mobile">Profile</span>
+                </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500"  href="projects.html">
+                    <i class="fa-solid fa-diagram-project fa-fw"></i>
+                    <span class="hide-mobile">Project</span>
+                </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500"  href="courses.html">
+                    <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                    <span class="hide-mobile">Courses</span>
+                </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500"  href="friends.html">
+                    <i class="fa-solid fa-address-book fa-fw"></i>
+                    <span class="hide-mobile">Friends</span>
+                </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500"  href="files.html">
+                    <i class="fa-solid fa-file fa-fw"></i>
+                    <span class="hide-mobile">File</span>
+                </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500"  href="plans.html">
+                    <i class="fa-solid fa-id-card fa-fw"></i>
+                    <span class="hide-mobile">Plans</span>
+                </a></li>
+            </ul>
+        </div>
+        <div class="content overflow w-full">
+            <header class="p-15 d-flex space-btw bg-white">
+                <div class="serch p-relative ">
+                    <input class="p-10" type="search" placeholder="Type A Keyword">
+                </div>
+                <div class="icon d-flex  aligne-item">
+                    <span class="notification p-relative">
+                        <i class="fa-regular fa-bell fa-lg  p-relative"></i>
+                    </span>
+                    <img src="imgs/avatar.png" alt="" class="br-50">
+                </div>
+            </header>
+            <h1 class="p-relative ">
+                dashboard
+            </h1>
+            <div class="wrapper d-grid gap-20">
+                <div class="welcom bg-white br-10 overflow text-c-mobile block-mobile">
+                        <div class="welcom-header bg-gray d-flex space-btw p-20 ">
+                            <div class="text-part">
+                                <h2 class="spical-title">
+                                    welcome
+                                </h2> 
+                                <p class="c-gray ">
+                                    Aymen
+                                </p>
+                            </div>
+                            <img class="hide-mobile" src="imgs/welcome.png" alt="">
+                        </div>    
+                        <img src="imgs/avatar.png" alt="" width="50px" >
+                        <div class="welcom-dis d-flex p-20 space-btw text-c">
+                            <div>
+                                <div>
+                                    Aymen Mermoul
+                                </div>
+                                <p class="c-gray ">
+                                    Developer
+                                </p>
+                            </div>
+                            <div >
+                                <div>
+                                    56
+                                </div>
+                                <p class="c-gray">
+                                    Projects
+                                </p>
+                            </div>
+                            <div>
+                                <div>
+                                    $2100
+                                </div>
+                                <p class="c-gray">
+                                    Earned
+                                </p>
+                            </div>
+                        </div>
+                        <a href="#profile" class="bg-blue br-6 d-block fit-width">
+                            Profile
+                        </a>
+                    
+                </div>
+                <div class="draft bg-white br-10 block-mobile p-20">
+                    <h2 class="spical-title">
+                        quick draft
+                    </h2>
+                    <p class="c-gray">
+                        Write A Draft For Your Ideas
+                    </p>
+                    <form action="">
+                        <input class="bg-gray p-10 w-full mp-20 b-none br-6" type="text" name="" id="" placeholder="Title">
+                        <textarea class="bg-gray p-10 mp-20 w-full b-none br-6" name="" id="" placeholder="Yout Thought"></textarea>
+                    </form>
+                    <a href="" class="bg-blue br-6 d-block fit-width">
+                        Save
+                    </a>
+                </div>
+                <div class="year-target bg-white bg-white br-10 block-mobile overflow p-20">
+                    <h2 class="spical-title ">
+                        Yearly Targets
+                    </h2>
+                    <p>
+                        Targets Of The Year
+                    </p>
+                    <div class="target-row d-flex aligne-item mp-20">
+                        <div class="icon blue flex-center">
+                        <i class="p-relative fa-solid fa-dollar-sign fa-lg c-blue"></i>
+                        </div>
+                        <div class="box text">
+                            <span class="c-gray d-block fs-14 mb-20">
+                                Money
+                            </span>
+                            <span class="c-black fs-20 d-block fw-700 mb-20">
+                                &#36;20.000
+                            </span>
+                            <div class="presnteg p-relative blue">
+                                <span class="bg-blue d-block p-relative blue-one" style="width: 80%;">
+                                    <span class="bg-blue c-white fs-14 br-6" > 80%</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="target-row d-flex aligne-item mp-20">
+                        <div class="icon orange flex-center">
+                            <i class="p-relative fa-solid fa-code fa-lg c-orang"></i>
+                        </div>
+                        <div class="box text">
+                            <span class="c-gray d-block fs-14 mb-20">
+                                Projects
+                            </span>
+                            <span class="c-black fs-20 d-block fw-700 mb-20">
+                                65
+                            </span>
+                            <div class="presnteg p-relative orange">
+                                <span class="bg-orange d-block p-relative orange-one" style="width: 55%;">
+                                    <span class="bg-orange c-white fs-14 br-6"> 55%</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="target-row d-flex aligne-item mp-20">
+                        <div class="icon green flex-center">
+                            <i class="p-relative fa-solid fa-user fa-lg c-green"></i>
+                        </div>
+                        <div class="box text">
+                            <span class="c-gray d-block fs-14 mb-20">
+                                Team
+                            </span>
+                            <span class="c-black fs-20 d-block fw-700 mb-20">
+                                1
+                            </span>
+                            <div class="presnteg p-relative green">
+                                <span class="bg-green d-block p-relative green-one" style="width: 70%;">
+                                    <span class="bg-green c-white fs-14 br-6"> 70%</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tickets bg-white p-20 br-10">
+                    <h2 class="spical-title">
+                        Tickets Statistics
+                    </h2>
+                    <p class="c-gray">
+                        Everything About Support Tickets
+                    </p>
+                    <div class="ticket-container text-c d-flex gap-20 f-wrap">
+                        <div class="box aligne-item br-10 p-20">
+                            <i class="fa-solid fa-dashboard fa-2x c-orang"></i>
+                            <span class="d-block">
+                                2403
+                            </span>
+                            <p class="c-gray fs-14">
+                                Total
+                            </p>
+                        </div>
+                        <div class="box  aligne-item br-10 p-20">
+                            <i class="fa-solid fa-upload fa-2x c-blue"></i>
+                            <span class="d-block">
+                                450
+                            </span>
+                            <p class="c-gray fs-14">
+                                Pending
+                            </p>
+                        </div>
+                        <div class="box aligne-item br-10 p-20">
+                            <i class="fa-solid fa-delete-left fa-2x c-red"></i>
+                            <span class="d-block">
+                                2403
+                            </span>
+                            <p class="c-gray fs-14">
+                                Deleted
+                            </p>
+                        </div>
+                        <div class="box  aligne-item br-10 p-20">
+                            <i class="fa-solid fa-check-circle fa-2x c-green"></i>
+                            <span class="d-block">
+                                450
+                            </span>
+                            <p class="c-gray fs-14">
+                                Pin
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="news text-c-mobile p-20 br-10 bg-white">
+                    <h2 class=" spical-title" style="margin-bottom: 15px;"> 
+                        Last News
+                    </h2>
+                    <div class="box d-flex aligne-item">
+                        <img class="br-10" src="imgs/news-01.png" alt="">
+                        <div class="new-text">
+                            <h4 class=" fw-500">
+                                Created Sass Section
+                            </h4>
+                            <p class="c-gray fs-14">
+                                New SASS Example & Tutorials
+                            </p>
+                        </div>
+                        <span class="fit-width d-block c-black bg-gray fs-13 br-6">
+                            3 Days Ago
+                        </span>
+                    </div>
+                    <div class="box d-flex aligne-item">
+                        <img class="br-10" src="imgs/news-02.png" alt="">
+                        <div class="new-text">
+                            <h4 class=" fw-500">
+                                Changed The Design
+                            </h4>
+                            <p class="c-gray fs-14">
+                                A Brand New Website Design
+                            </p>
+                        </div>
+                        <span class="fit-width d-block c-black bg-gray fs-13 br-6">
+                            5 Days Ago
+                        </span>
+                    </div>
+                    <div class="box d-flex aligne-item">
+                        <img class="br-10" src="imgs/news-03.png" alt="">
+                        <div class="new-text">
+                            <h4 class=" fw-500">
+                                Team Increased
+                            </h4>
+                            <p class="c-gray fs-14">
+                                3 Developers Joined The Team
+                            </p>
+                        </div>
+                        <span class= "fit-width c-black bg-gray fs-13 br-6">
+                            7 Days Ago
+                        </span>
+                    </div>
+                    <div class="box d-flex aligne-item">
+                        <img class="br-10" src="imgs/news-04.png" alt="">
+                        <div class="new-text">
+                            <h4 class=" fw-500">
+                                Added Payment Gateway
+                            </h4>
+                            <p class="c-gray fs-14">
+                                Many New Payment Gateways Added
+                            </p>
+                        </div>
+                        <span class="fit-width d-block c-black bg-gray fs-13 br-6">
+                            9 Days Ago
+                        </span>
+                    </div>
+                </div>
+                <div class="tasks bg-white br-10 p-20">
+                    <h2 class="spical-title mp-20">
+                        Lates Tasks
+                    </h2>
+                    <div class="box  pb-20 d-flex space-btw aligne-item">
+                        <div class="text">
+                            <p class="fs-15 fw-700 ">
+                                Record One New Video
+                            </p>
+                            <p class="c-gray fs-16 mt-0 m-0">
+                                Record Python Create Exe Project
+                            </p>
+                        </div>
+                        <i class="fa-regular fa-trash-can"></i>
+                    </div>
+                    <div class="box  pb-20 d-flex space-btw aligne-item">
+                        <div class="text">
+                            <p class="fs-15 fw-700 ">
+                                Write Article
+                            </p>
+                            <p class="c-gray fs-16 mt-0 m-0">
+                                Write Low Level vs High Level Languages
+                            </p>
+                        </div>
+                        <i class="fa-regular fa-trash-can"></i>
+                    </div>
+                    <div class="box  pb-20 d-flex space-btw aligne-item">
+                        <div class="text">
+                            <p class="fs-15 fw-700 ">
+                                Finsh Project
+                            </p>
+                            <p class="c-gray fs-16 mt-0 m-0">
+                                Puplish Academy Programming Project 
+                            </p>
+                        </div>
+                        <i class="fa-regular fa-trash-can"></i>
+                    </div>
+                    <div class="box  pb-20 d-flex space-btw aligne-item">
+                        <div class="text">
+                            <p class="fs-15 fw-700 line-through opacity">
+                                Attend Metting
+                            </p>
+                            <p class="c-gray fs-16 mt-0 m-0 line-through opacity">
+                                Attend The Project Business Analysis Metting 
+                            </p>
+                        </div>
+                        <i class="fa-regular fa-trash-can opacity"></i>
+                    </div>
+                    <div class="box  d-flex space-btw aligne-item">
+                        <div class="text">
+                            <p class="fs-15 fw-700 ">
+                                Finsh Lesson
+                            </p>
+                            <p class="c-gray fs-16 mt-0 m-0">
+                                Finish Teching Flex Box
+                            </p>
+                        </div>
+                        <i class="fa-regular fa-trash-can"></i>
+                    </div>
+                </div>
+                <div class="search bg-white br-10 p-20">
+                    <h2 class="spical-title mp-20">
+                        Top Search Items
+                    </h2>
+                    <div class="d-flex space-btw c-gray fs-16">
+                        <p>
+                            Keyword
+                        </p>
+                        <p>
+                            Search Count
+                        </p>
+                    </div>
+                    <div class="box d-flex space-btw p-15-0 alinge-item c-black">
+                        <span class="d-block fs-16 fw-600 mb-20">
+                            Programming
+                        </span>
+                        <span class="bg-gray p-5-10 br-6">
+                            321
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-15-0 alinge-item c-black">
+                        <span class="d-block fs-16 fw-600 mb-20">
+                            JavaScript
+                        </span>
+                        <span class="bg-gray p-5-10 br-6">
+                            23
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-15-0 alinge-item c-black">
+                        <span class="d-block fs-16 fw-600 mb-20">
+                            PHP
+                        </span>
+                        <span class="bg-gray p-5-10 br-6">
+                            343
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-15-0 alinge-item c-black">
+                        <span class="d-block fs-16 fw-600 mb-20">
+                            Code
+                        </span>
+                        <span class="bg-gray p-5-10 br-6">
+                            432
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-15-0 alinge-item c-black">
+                        <span class="d-block fs-16 fw-600 mb-20">
+                            Design
+                        </span>
+                        <span class="bg-gray p-5-10 br-6">
+                            13
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-15-0 alinge-item c-black">
+                        <span class="d-block fs-16 fw-600 mb-20">
+                            logic
+                        </span>
+                        <span class="bg-gray p-5-10 br-6">
+                            343
+                        </span>
+                    </div>
+                </div>
+                <div class="latest-uoload bg-white p-20 br-10">
+                    <h2 class="spical-title mp-20">
+                        Latest Uploads
+                    </h2>
+                    <div class="box d-flex space-btw p-10 aligne-item">
+                        <div class="text d-flex aligne-item">
+                            <img src="imgs/pdf.svg" alt="">
+                            <div >
+                            <p class="c-black fw-500 ">
+                                my-file.pdf
+                            </p>
+                            <p class="c-gray">
+                                Elzero
+                            </p>
+                            </div>
+                        </div>
+                        <span class="d-block bg-gray p-5-10 br-6">
+                            2.5mo
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-10 aligne-item">
+                        <div class="text d-flex aligne-item">
+                            <img src="imgs/png.svg" alt="">
+                            <div>
+                                <p class="c-black fw-500 ">
+                                    my-file.png
+                                </p>
+                                <p class="c-gray">
+                                    Tark
+                                </p>
+                            </div>
+                        </div>
+                        <span class="d-block bg-gray p-5-10 br-6">
+                            4.3mo
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-10 aligne-item">
+                        <div class="text d-flex aligne-item">
+                            <img src="imgs/psd.svg" alt="">
+                            <div>
+                                <p class="c-black fw-500 ">
+                                    my-file.psd
+                                </p>
+                                <p class="c-gray">
+                                    Admin
+                                </p>
+                            </div>
+                        </div>
+                        <span class="d-block bg-gray p-5-10 br-6">
+                            23mo
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-10 aligne-item">
+                        <div class="text d-flex aligne-item">
+                            <img src="imgs/txt.svg" alt="">
+                            <div>
+                                <p class="c-black fw-500 ">
+                                    my-file.txt
+                                </p>
+                                <p class="c-gray">
+                                    Aymen
+                                </p>
+                            </div>
+                        </div>
+                        <span class="d-block bg-gray p-5-10 br-6">
+                            0.5mo
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-10 aligne-item">
+                        <div class="text d-flex aligne-item">
+                            <img src="imgs/zip.svg" alt="">
+                            <div>
+                                <p class="c-black fw-500 ">
+                                    my-file.zip
+                                </p>
+                                <p class="c-gray">
+                                    Katu
+                                </p>
+                            </div>
+                        </div>
+                        <span class="d-block bg-gray p-5-10 br-6">
+                            33mo
+                        </span>
+                    </div>
+                    <div class="box d-flex space-btw p-10 aligne-item">
+                        <div class="text d-flex aligne-item">
+                            <img src="imgs/avi.svg" alt="">
+                            <div>
+                                <p class="c-black fw-500 ">
+                                    my-file.avi
+                                </p>
+                                <p class="c-gray">
+                                    haly 
+                                </p>
+                            </div>
+                        </div>
+                        <span class="d-block bg-gray p-5-10 br-6">
+                            33.5mo
+                        </span>
+                    </div>
+                </div>
+                <div class= "p-relative last-project p-20 bg-white br-10 c-black">
+                    <h2 class="spical-title mp-20">
+                        Last Project Progress
+                    </h2>
+                    <ul class="p-relative">
+                        <li class="p-relative done fs-20 mt-20 d-flex aligne-item">
+                            Got The Project
+                        </li>
+                        <li class="p-relative done fs-20 mt-20 d-flex aligne-item">
+                            Started The Project
+                        </li>
+                        <li class="p-relative done fs-20 mt-20 d-flex aligne-item">
+                            The Project About To Finish
+                        </li>
+                        <li class="p-relative  animated fs-20 mt-20 d-flex aligne-item">
+                            Test The Project
+                        </li>
+                        <li class="p-relative  fs-20 mt-20 d-flex aligne-item">
+                            Finish The Project & Get Money
+                        </li>
+                    </ul>
+                    <img src="imgs/project.png" class="hide-mobile" alt="">
+                </div>
+                <div class="reminders p-20 bg-white br-10">
+                    <h2 class="spical-title mp-20"> 
+                        Reminders
+                    </h2>
+                    <ul>
+                        <li class="d-flex aligne-item mt-15">
+                            <span class="bg-blue"></span>
+                            <div class="bl-blue">
+                                <p class="fs-20 fw-600 c-black m-0">
+                                    Check My Tesks List
+                                </p>
+                                <p class="c-gray fs-15 m-0">
+                                    07/25/2025
+                                </p>
+                            </div>
+                        </li>
+                        <li class="d-flex aligne-item mt-15">
+                            <span class="bg-green"></span>
+                            <div class="bl-green">
+                                <p class="fs-20 fw-600 c-black m-0">
+                                    Check My Tesks List
+                                </p>
+                                <p class="c-gray fs-15 m-0">
+                                    07/25/2025
+                                </p>
+                            </div>
+                        </li>
+                        <li class="d-flex aligne-item mt-15">
+                            <span class="bg-red"></span>
+                            <div class="bl-orang "> 
+                                <p class="fs-20 fw-600 c-black m-0">
+                                    Check My Tesks List
+                                </p>
+                                <p class="c-gray fs-15 m-0">
+                                    07/25/2025
+                                </p>
+                            </div>
+                        </li>
+                        <li class="d-flex aligne-item mt-15">
+                            <span class="bg-orange"></span>
+                            <div class="bl-red">
+                                <p class="fs-20 fw-600 c-black m-0">
+                                    Check My Tesks List
+                                </p>
+                                <p class="c-gray fs-15 m-0">
+                                    07/25/2025
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="latest-post bg-white p-20 br-10">
+                    <h2 class="spical-title ">
+                        Latest Post
+                    </h2>
+                    <div class= "text d-flex aligne-item ">
+                        <img src="imgs/avatar.png" alt="">
+                        <div class="text">
+                            <p class="c-black fw-700 fs-16 m-0">
+                                Aymen Mermoul
+                            </p>
+                            <p class="c-gray fw-500 fs-16 m-0 ">
+                                About 2 Hours Ago
+                            </p>
+                        </div>
+                    </div>
+                    <div class="post mt-20 mp-20 pt-15 pb-15 fs-16">
+                        You can fool all of the people some of the time, and some of the people all of the time, but you can't fool all of
+                        the
+                        people all of the time.
+                    </div>
+                    <div class="d-flex space-btw c-gray">
+                        <span>
+                            <i class="fa-solid fa-heart-crack"></i>
+                            143
+                        </span>
+                        <span>
+                            <i class="fa-solid fa-comment-sms"></i>
+                            344
+                        </span>
+                    </div>
+                </div>
+                <div class="social-stats bg-white p-20 br-10">
+                    <h2 class="spical-title ">
+                        Social Media Stats
+                    </h2>
+                   <div class="box twitter p-15 d-flex aligne-item space-btw p-relative">
+                        <i class="fa-brands h-full fa-twitter fa-2x c-white "></i>
+                        <span>
+                            32K Followers
+                        </span>
+                        <a href="#" class="p-5-10 br-6 c-white fs-13">Follow</a>
+                    </div>
+                    <div class="box facebook p-15 d-flex aligne-item space-btw p-relative">
+                        <i class="fa-brands h-full fa-facebook fa-2x c-white "></i>
+                        <span>
+                            32K Followers
+                        </span>
+                        <a href="#" class="p-5-10 br-6 c-white fs-13">Follow</a>
+                    </div>
+                    <div class="box youtube p-15 d-flex aligne-item space-btw p-relative">
+                        <i class="fa-brands h-full fa-youtube fa-2x c-white "></i>
+                        <span>
+                            32K Followers
+                        </span>
+                        <a href="#" class="p-5-10 br-6 c-white fs-13">Follow</a>
+                    </div>
+                    <div class="box linkedin p-15 d-flex aligne-item space-btw p-relative">
+                        <i class="fa-brands h-full fa-linkedin fa-2x c-white "></i>
+                        <span>
+                            32K Followers
+                        </span>
+                        <a href="#" class="p-5-10 br-6 c-white fs-13">Follow</a>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="table p-20 br-10 bg-white c-black  m-20">
+                <h2 class="spical-title">
+                    Projects
+                </h2>
+               <div class="resposive-table">
+                <table class="main-table w-full">
+                    <tr>
+                        <th class="c-black fw-700 p-15 bg-gray">
+                            Name
+                        </th>
+                        <th class="c-black fw-700 p-15 bg-gray">
+                            Finish Date
+                        </th>
+                        <th class="c-black fw-700 p-15 bg-gray">
+                            Client
+                        </th>
+                        <th class="c-black fw-700 p-15 bg-gray">
+                            Price
+                        </th>
+                        <th class="c-black fw-700 p-15 bg-gray">
+                            Team
+                        </th>
+                        <th class="c-black fw-700 p-15 bg-gray">
+                            Status
+                        </th>
+                    </tr>
+                    <tr>
+                        <td class="p-15">
+                            My Portfoli
+                        </td>
+                        <td class="p-15">
+                            26 Des 2026
+                        </td>
+                        <td class="p-15">
+                            Me
+                        </td>
+                        <td class="p-15">
+                            Free
+                        </td>
+                        <td class="p-15 d-flex aligne-item p-relative">
+                            <img src="imgs/team-01.png" class="br-50" width="35px" alt="">
+                            <img src="imgs/team-02.png" class="br-50" width="35px" alt="">
+                            <img src="imgs/team-03.png" class="br-50" width="35px" alt="">
+                            <img src="imgs/team-04.png" class="br-50" width="35px" alt="">
+                        </td>
+                
+                        <td class="p-15">
+                            <p class="Pending bg-orange c-white fit-width br-6 p-5-10 m-0 fs-13">
+                                Pending
+                            </p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="p-15">
+                            Dashboard
+                        </td>
+                        <td class="p-15">
+                            6 Jul 2024
+                        </td>
+                        <td class="p-15">
+                            OpenAI
+                        </td>
+                        <td class="p-15">
+                            $3000
+                        </td>
+                        <td class="p-15 d-flex aligne-item p-relative">
+                            <img src="imgs/team-01.png" class="br-50" width="35px" alt="">
+                            <img src="imgs/team-02.png" class="br-50" width="35px" alt="">
+                            <img src="imgs/team-03.png" class="br-50" width="35px" alt="">
+                        </td>
+                
+                        <td class="p-15">
+                            <p class=" bg-green c-white fit-width br-6 p-5-10 m-0 fs-13">
+                                Completed
+                            </p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="p-15">
+                            Shop App
+                        </td>
+                        <td class="p-15">
+                            17 Jun 2025
+                        </td>
+                        <td class="p-15">
+                            OpenAI
+                        </td>
+                        <td class="p-15">
+                            $2300
+                        </td>
+                        <td class="p-15 d-flex aligne-item p-relative">
+                            <img src="imgs/team-01.png" class="br-50" width="35px" alt="">
+                            <img src="imgs/team-02.png" class="br-50" width="35px" alt="">
+                        </td>
+                
+                        <td class="p-15">
+                            <p class=" bg-blue c-white fit-width br-6 p-5-10 m-0 fs-13">
+                                In Progress
+                            </p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="p-15">
+                            Landing Page
+                        </td>
+                        <td class="p-15">
+                            20 Mar 2024
+                        </td>
+                        <td class="p-15">
+                            Facebook
+                        </td>
+                        <td class="p-15">
+                            $4000
+                        </td>
+                        <td class="p-15 d-flex aligne-item p-relative">
+                            <img src="imgs/team-01.png" class="br-50" width="35px" alt="">
+                            <img src="imgs/team-02.png" class="br-50" width="35px" alt="">
+                            <img src="imgs/team-03.png" class="br-50" width="35px" alt="">
+                        </td>
+                
+                        <td class="p-15">
+                            <p class=" bg-red c-white fit-width br-6 p-5-10 m-0 fs-13">
+                                Rejected
+                            </p>
+                        </td>
+                    </tr>
+                
+                </table>
+               </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

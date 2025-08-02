@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Fremwork file -->
+    <link rel="stylesheet" href="css/fremwork.css">
+    <!-- Main css file  -->
+    <link rel="stylesheet" href="/css/master.css">
+    <!-- Fontawesom library  -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <title>Settings</title>
+</head>
+<body>
+    <div class="page d-flex">
+        <div class="sidebar p-20 bg-white p-relative ">
+            <h3 class="p-relative text-c mt-0 fw-700">
+                Elzero
+            </h3>
+            <ul>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="dashbaord.html">
+                        <i class="fa-solid fa-chart-bar fa-fw"></i>
+                        <span class="hide-mobile">Dashbord</span>
+                    </a></li>
+                <li><a class="active d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="setting.html">
+                        <i class="fa-solid fa-gear fa-fw"></i>
+                        <span class="hide-mobile">Setting</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="profile.html">
+                        <i class="fa-solid fa-user fa-fw"></i>
+                        <span class="hide-mobile">Profile</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="projects.html">
+                        <i class="fa-solid fa-diagram-project fa-fw"></i>
+                        <span class="hide-mobile">Project</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="courses.html">
+                        <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                        <span class="hide-mobile">Courses</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="friends.html">
+                        <i class="fa-solid fa-address-book fa-fw"></i>
+                        <span class="hide-mobile">Friends</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="files.html">
+                        <i class="fa-solid fa-file fa-fw"></i>
+                        <span class="hide-mobile">File</span>
+                    </a></li>
+                <li><a class=" d-flex aligne-item fs-14 c-black br-6 p-10 fw-500" href="plans.html">
+                        <i class="fa-solid fa-id-card fa-fw"></i>
+                        <span class="hide-mobile">Plans</span>
+                    </a></li>
+            </ul>
+        </div>
+        <div class="content overflow w-full">
+            <header class="p-15 d-flex space-btw bg-white">
+                <div class="serch p-relative ">
+                    <input class="p-10" type="search" placeholder="Type A Keyword">
+                </div>
+                <div class="icon d-flex  aligne-item">
+                    <span class="notification p-relative">
+                        <i class="fa-regular fa-bell fa-lg  p-relative"></i>
+                    </span>
+                    <img src="imgs/avatar.png" alt="" class="br-50">
+                </div>
+            </header>
+            <h1 class="p-relative ">
+                Settings
+            </h1>
+            <div class="setting-page d-grid gap-20 m-20">
+                <div class="sit-control p-20 bg-white br-10">
+                    <h2 class="spical-title ">
+                        Site Control 
+                    </h2>
+                    <p>
+                        Control The Website If There Is Maintenance
+                    </p>
+                    <div class="text d-flex space-btw aligne-item">
+                        <div>
+                            <h3 class="fs-16 c-black m-0 mp-10">
+                                Website Control
+                            </h3>
+                            <p class="fs-13 c-gray m-0">
+                                Open/Clos Website And Type The resone
+                            </p>
+                        </div>
+                        <label for="">
+                            <input class="toggle-checkbox" type="checkbox"  checked>
+                            <div class="toggle-switch p-relative">
+                            </div>
+                        </label>
+                    </div>
+                    <textarea class="w-full br-10 p-15 mt-20 d-block" placeholder="Close Message Content"></textarea>
+                </div>
+                <div class="general-info p-20 bg-white br-10">
+                    <h2 class="spical-title ">
+                        General Info
+                    </h2>
+                    <p>
+                        General Information About Your Account
+                    </p>
+                    <div class=" mp-20 " >
+                        <label class="fs-13 c-gray d-block ">
+                            First Name
+                        </label>
+                        <input class="w-full p-10 mt-10 br-6" type="text" name="" id=""placeholder ="First Name ">
+                    </div>
+                    <div class=" mp-20">
+                        <label class="fs-13 c-gray d-block ">
+                            Last Name
+                        </label>
+                        <input class="w-full p-10 mt-10 br-6" type="text" name="" id="" placeholder="Last Name ">
+                    </div>
+                    <div >
+                        <label class="fs-13 c-gray d-block ">
+                            Email
+                        </label>
+                        <input class="w-full p-10 mt-10 br-6 " type="email" name="" id="" placeholder="cc@ay.com" readonly> 
+                       
+                    </div>
+                    
+                </div>
+                <div class="security-info p-20 bg-white br-10">
+                    <h2 class="spical-title ">
+                        Secerity Info
+                    </h2>
+                    <p>
+                        Security Information About Your Account
+                    </p>
+                    <div class="form d-flex aligne-item space-btw pb-15">
+                        <div>
+                            <p class="fs-16 c-black fw-600 m-0">
+                                PassWord
+                            </p>
+                            <p class="fs-13 c-gray mt-5">
+                            Last Change On 05/09/2019 
+                            </p>
+                        </div>
+                        <a href="#" class="bg-blue c-white br-6 p-5-10 fs-15">
+                            Change
+                        </a>
+                    </div>
+                    <div class="form d-flex aligne-item space-btw pb-15 mt-15">
+                        <div>
+                            <p class="fs-16 c-black fw-600 m-0">
+                                Two-Factor Authentication
+                            </p>
+                            <p class="fs-13 c-gray mt-5">
+                                Enable/Disable The Feature
+                            </p>
+                        </div>
+                    <label for="">
+                        <input class="toggle-checkbox" type="checkbox" checked>
+                        <div class="toggle-switch p-relative">
+                        </div>
+                    </label>
+                    </div>
+                    <div class="form d-flex aligne-item space-btw">
+                        <div>
+                            <p class="fs-16 c-black fw-600 m-0">
+                                Devices
+                            </p>
+                            <p class="fs-13 c-gray mt-5">
+                                Check The Login Devices List
+                            </p>
+                        </div>
+                        <a href="#" class="bg-gray c-black br-6 p-5-10 fs-15">
+                            Devices
+                        </a>
+                    </div>
+                </div>
+                <div class="social-info p-20 bg-white br-10">
+                    <h2 class="spical-title ">
+                        Social Info
+                    </h2>
+                    <p>
+                        Social Media Information
+                    </p>
+                    <div class="social-form d-flex aligne-item mp-10">
+                        <i class="fa-brands  fa-twitter bg-gray"></i>
+                        <input class="w-full bg-gray fs-15 " type="text" placeholder="Twitter Username">
+                    </div>
+                    <div class="social-form d-flex aligne-item mp-10">
+                        <i class="fa-brands  fa-facebook bg-gray"></i>
+                        <input class="w-full bg-gray fs-15 " type="text" placeholder="Facebook Username">
+                    </div>
+                    <div class="social-form d-flex aligne-item mp-10">
+                        <i class="fa-brands  fa-youtube bg-gray"></i>
+                        <input class="w-full bg-gray fs-15 " type="text" placeholder="Youtube Username">
+                    </div>
+                    <div class="social-form d-flex aligne-item mp-10">
+                        <i class="fa-brands  fa-linkedin bg-gray"></i>
+                        <input class="w-full bg-gray fs-15 " type="text" placeholder="Linkedin Username">
+                    </div>
+                </div>
+                <div class="widget-control p-20 br-10 bg-white">
+                    <h2 class="spical-title ">
+                        Widgets Control
+                    </h2>
+                    <p>
+                        Show/Hide Widgets
+                    </p>
+                    <div class="wedget-checkbox d-flex aligne-item mp-15">
+                        <input  type="checkbox" id="one" checked>
+                        <label class="p-relative" for="one">
+                            Quick Draft
+                        </label>
+                    </div>
+                    <div class="wedget-checkbox d-flex aligne-item mp-15">
+                        <input  type="checkbox" id="two" checked>
+                        <label class="p-relative" for="two">
+                            Yearly Targets
+                        </label>
+                    </div>
+                    <div class="wedget-checkbox d-flex aligne-item mp-15">
+                        <input type="checkbox" id="three" checked>
+                        <label class="p-relative" for="three" >
+                            Trakcts Statistics
+                        </label>
+                    </div>
+                    <div class="wedget-checkbox d-flex aligne-item mp-15">
+                        <input type="checkbox" id="four">
+                        <label class="p-relative" for="four">
+                            Latest News
+                        </label>
+                    </div> 
+                    <div class="wedget-checkbox d-flex aligne-item mp-15">
+                        <input type="checkbox" id="five" checked>
+                        <label class="p-relative" for="five">
+                            Latest Tasks
+                        </label>
+                    </div>
+                </div>
+                <div class="backup-manager p-20 br-10 bg-white">
+                    <h2 class="spical-title">
+                        Backup Manager
+                    </h2>
+                    <p>
+                        Controt Backup Time And Location
+                    </p>
+                    <div class="radio-check d-flex aligne-item mp-15">
+                        <input type="radio" name="time" id="daily">
+                        <label for="daily">
+                            Daily
+                        </label>
+                    </div>
+                    <div class="radio-check d-flex aligne-item mp-15">
+                        <input type="radio" name="time" id="Weekly">
+                        <label for="Weekly">
+                            Weekly
+                        </label>
+                    </div>
+                    <div class="radio-check d-flex aligne-item mp-15">
+                        <input type="radio" name="time" id="monthly" checked>
+                        <label for="monthly">
+                            Monthly
+                        </label>
+                    </div>
+                    <div class="backup-servers d-flex  aligne-item pt-15 ">
+                        <input type="radio" name="backup" id="segma">
+                        <div class="server w-full mp-10 br-10 text-c">
+                            <label class="d-block" for="segma">
+                                <i class="fa-solid fa-server d-block mp-10"></i>
+                                Segema
+                            </label>
+                        </div>
+                        <input type="radio" name="backup" id="Zero">
+                        <div class="server w-full mp-10 br-10 text-c">
+                            <label class="d-block" for="Zero">
+                                <i class="fa-solid fa-server  mp-10"></i>
+                                Zerp
+                            </label>
+                        </div>
+                        <input type="radio" name="backup" id="Hero" checked>
+                        <div class="server w-full mp-10 br-10 text-c" >
+                            <label class="d-block" for="Hero">
+                                <i class="fa-solid fa-server d-block mp-10"></i>
+                                Hero
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</body>
